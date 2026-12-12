@@ -1,0 +1,17 @@
+TecnoShop - Cuentas y roles (simulado, sin base de datos)
+
+CUENTA ADMINISTRADORA INICIAL
+  Correo: admin@tecnoshop.com
+  Clave : Admin123
+  (se cambian en js/funciones.js, constantes ADMIN_CORREO y ADMIN_CLAVE)
+
+ROLES
+  admin   -> ve el enlace "Administrar" y entra a admin.html (productos + cuentas)
+  cliente -> toda cuenta nueva creada en login.html; compra, pero no entra al panel
+
+El administrador puede dar o quitar el rol admin a otras cuentas desde admin.html.
+Los datos viven en el LocalStorage del navegador (tecnoshop_usuarios, tecnoshop_sesion).
+Para reiniciar cuentas: F12 > Application > Local Storage > borrar esas dos claves.
+
+NOTA: es una simulacion para el proyecto. En un sitio real la validacion de roles
+y las contrasenas se manejan en el servidor con base de datos.
